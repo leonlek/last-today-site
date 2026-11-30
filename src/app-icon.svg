@@ -1,0 +1,14 @@
+<!-- Last Today app icon (concept C, Then / Now). Full-bleed square: iOS applies the rounded mask.
+     Render: see design/README.md -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 100 100">
+  <defs><clipPath id="then"><polygon points="0,0 60,0 40,100 0,100"/></clipPath></defs>
+  <rect width="100" height="100" fill="#3D8BE8"/>
+  <circle cx="56" cy="42" r="15" fill="#FFC83D"/>
+  <path d="M0 72 Q28 52 52 66 T100 60 V100 H0 Z" fill="#23A665"/>
+  <g clip-path="url(#then)">
+    <rect width="100" height="100" fill="#D8C2A3"/>
+    <circle cx="56" cy="42" r="15" fill="#F2E4C8"/>
+    <path d="M0 72 Q28 52 52 66 T100 60 V100 H0 Z" fill="#A9875F"/>
+  </g>
+  <line x1="60" y1="0" x2="40" y2="100" stroke="#FFFFFF" stroke-width="2.5"/>
+</svg>

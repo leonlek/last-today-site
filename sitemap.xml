@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://leonlek.github.io/last-today-site/</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://leonlek.github.io/last-today-site/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonlek.github.io/last-today-site/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonlek.github.io/last-today-site/"/>
+  </url>
+  <url>
+    <loc>https://leonlek.github.io/last-today-site/en/</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://leonlek.github.io/last-today-site/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonlek.github.io/last-today-site/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonlek.github.io/last-today-site/"/>
+  </url>
+  <url>
+    <loc>https://leonlek.github.io/last-today-site/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://leonlek.github.io/last-today-site/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonlek.github.io/last-today-site/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonlek.github.io/last-today-site/privacy/"/>
+  </url>
+  <url>
+    <loc>https://leonlek.github.io/last-today-site/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://leonlek.github.io/last-today-site/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonlek.github.io/last-today-site/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonlek.github.io/last-today-site/privacy/"/>
+  </url>
+  <url>
+    <loc>https://leonlek.github.io/last-today-site/support/</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://leonlek.github.io/last-today-site/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonlek.github.io/last-today-site/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonlek.github.io/last-today-site/support/"/>
+  </url>
+  <url>
+    <loc>https://leonlek.github.io/last-today-site/en/support/</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://leonlek.github.io/last-today-site/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonlek.github.io/last-today-site/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonlek.github.io/last-today-site/support/"/>
+  </url>
+</urlset>
